@@ -3,15 +3,15 @@ import { Link } from "react-router-dom";
 
 export default function Home() {
   return (
-    <div className="px-6">
+    <div className="px-4 md:px-6">
 
       {/* HERO SECTION */}
-      <section className="text-center py-28">
+      <section className="text-center py-20 sm:py-28">
 
         <motion.h1
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
-          className="text-6xl font-bold bg-gradient-to-r from-green-400 to-cyan-400 text-transparent bg-clip-text"
+          className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight sm:leading-snug bg-gradient-to-r from-green-400 to-cyan-400 text-transparent bg-clip-text"
         >
           Kaltrix
         </motion.h1>
@@ -19,7 +19,7 @@ export default function Home() {
         <motion.h2
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className="mt-4 text-3xl"
+          className="mt-4 text-2xl sm:text-3xl"
         >
           Build Secure. Scale Smart.
         </motion.h2>
@@ -29,17 +29,17 @@ export default function Home() {
           businesses grow securely in the digital world.
         </p>
 
-        <div className="mt-8 space-x-4">
+        <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-4">
           <Link
             to="/contact"
-            className="px-8 py-3 bg-green-400 text-black rounded-full"
+            className="w-full sm:w-auto text-center px-8 py-3 bg-green-400 text-black rounded-full"
           >
             Get Started
           </Link>
 
           <Link
             to="/services"
-            className="px-8 py-3 border border-white/20 rounded-full"
+            className="w-full sm:w-auto text-center px-8 py-3 border border-white/20 rounded-full"
           >
             View Services
           </Link>
@@ -73,7 +73,7 @@ export default function Home() {
             <motion.div
               key={i}
               whileHover={{ scale: 1.08 }}
-              className="bg-white/5 p-6 m-3 rounded-xl w-64"
+              className="bg-white/5 p-6 m-3 rounded-xl w-full max-w-xs sm:w-64"
             >
               {service}
             </motion.div>
@@ -86,7 +86,7 @@ export default function Home() {
       <section className="mt-20 text-center">
         <h2 className="text-4xl font-bold mb-10">Why Kaltrix?</h2>
 
-        <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        <div className="grid gap-6 max-w-5xl mx-auto sm:grid-cols-2 md:grid-cols-3">
 
           <div className="bg-white/5 p-6 rounded-xl">
             🔐 <h3 className="mt-3 text-xl">Security First</h3>
@@ -126,14 +126,14 @@ export default function Home() {
             <motion.div
               key={i}
               whileHover={{ scale: 1.08 }}
-              className="bg-white/5 p-6 m-3 rounded-xl w-64"
+              className="bg-white/5 p-6 m-3 rounded-xl w-full max-w-sm sm:w-64"
             >
               <h3 className="text-xl">{plan.name}</h3>
               <p className="text-2xl mt-3 text-green-400">{plan.price}</p>
 
               <Link
                 to="/contact"
-                className="mt-4 inline-block px-5 py-2 bg-green-400 text-black rounded-full"
+                className="mt-4 inline-block w-full text-center px-5 py-2 bg-green-400 text-black rounded-full"
               >
                 Choose Plan
               </Link>
@@ -157,7 +157,7 @@ export default function Home() {
             <motion.div
               key={i}
               whileHover={{ scale: 1.05 }}
-              className="bg-white/5 p-6 m-3 rounded-xl w-72"
+              className="bg-white/5 p-6 m-3 rounded-xl w-full max-w-sm sm:w-72"
             >
               <p className="text-gray-300">"{text}"</p>
             </motion.div>
