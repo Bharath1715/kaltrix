@@ -21,6 +21,17 @@ export default function Contact() {
 
     const body = new URLSearchParams(formData as any).toString();
 
+    // Netlify form submissions are not available in local dev server mode.
+    if (import.meta.env.DEV) {
+      console.warn("Local dev: skipped Netlify submission; using success fallback.");
+      setShowPopup(true);
+      setTimeout(() => {
+        navigate("/success");
+      }, 1200);
+      setIsSubmitting(false);
+      return;
+    }
+
     try {
       const response = await fetch("/", {
         method: "POST",
@@ -29,7 +40,7 @@ export default function Contact() {
       });
 
       if (!response.ok) {
-        throw new Error("Network response was not ok");
+        throw new Error(`Network response was not ok (${response.status})`);
       }
 
       setShowPopup(true);
@@ -66,6 +77,7 @@ export default function Contact() {
       <form
         name="kaltrix-contact"
         method="POST"
+        action="/"
         data-netlify="true"
         data-netlify-honeypot="bot-field"
         onSubmit={handleSubmit}
