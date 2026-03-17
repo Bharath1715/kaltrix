@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- VIEWPORT -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Kaltrix | Cybersecurity & Software Solutions</title>
+
+    <meta
+      name="description"
+      content="Kaltrix provides cybersecurity, web development, penetration testing, ERP and custom software solutions in Tirupur."
+    />
+
+    <meta
+      name="keywords"
+      content="cybersecurity Tirupur, web development Tirupur, penetration testing India, ERP software, network security"
+    />
+
+    <meta name="author" content="Kaltrix" />
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:title" content="Kaltrix - Build Secure. Scale Smart." />
+    <meta
+      property="og:description"
+      content="Cybersecurity & software solutions company based in Tirupur."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- CANONICAL -->
+    <link rel="canonical" href="https://yourdomain.com" />
+
+    <!-- FAVICON -->
+    <link rel="icon" href="/logo.png" />
+
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+  </head>
+
+  <body>
+
+    <!-- REACT ROOT -->
+    <div id="root"></div>
+
+    <!-- NETLIFY FORM DETECTION (IMPORTANT) -->
+    <form name="kaltrix-contact" netlify hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="text" name="service" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <!-- VITE ENTRY -->
+    <script type="module" src="/src/main.tsx"></script>
+
+  </body>
+</html>
